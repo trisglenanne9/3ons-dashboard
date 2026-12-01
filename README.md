@@ -7,7 +7,11 @@ In use since June 2026 by the heads of Audit and Tax and their team managers.
 
 🎬 **The 1-minute explainer** (voice and captions): what changed from the Power BI report, where the data comes from, and what one press of Refresh does (made-up data)
 
-https://github.com/user-attachments/assets/b47f3ff5-d2af-4c1e-90b4-e3ecce0e6388
+
+
+https://github.com/user-attachments/assets/1d5b6854-d084-46ca-9c14-5aefddad352a
+
+
 
 > **About the data:** every number, company and person on this page and in the demo is made up. The real dashboard runs on the firm's own data and is private.
 
