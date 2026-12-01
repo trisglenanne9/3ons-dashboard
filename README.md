@@ -3,7 +3,7 @@
 An accounting and advisory firm in Malaysia uses it to decide which audit and tax jobs to chase before they miss their deadline, which finished jobs did not pay for the time spent on them, and how much fee lost to resigning clients still has to be won back. It replaced a Power BI report that needed a Power BI licence for everyone who opened it.
 In use since June 2026 by the heads of Audit and Tax and their team managers.
 
-**3 Ons** is the firm's name for three questions asked of every job. **On Time**: did the audit draft go out within 45 days of the client's management accounts coming in, and the tax draft within 60? **On Budget**: did the fee cover the cost of the staff time booked to the job? **On Point**: did a reviewed job go through the firm's quality-review form? A fourth part tracks the clients who leave.
+**3 Ons** is the firm's name for three questions asked of every job. **On Time**: did the draft go out within the firm's target number of days from the client's management accounts coming in? (This showcase uses 30 days for audit and 40 for tax; the firm's own targets, client tiers and status wording are not published.) **On Budget**: did the fee cover the cost of the staff time booked to the job? **On Point**: did a reviewed job go through the firm's quality-review form? A fourth part tracks the clients who leave.
 
 🎬 **The 1-minute explainer** (voice and captions): what changed from the Power BI report, where the data comes from, and what one press of Refresh does (made-up data)
 
@@ -37,8 +37,8 @@ The brief was simple: **match the Power BI numbers first, then improve**, and ty
 
 - **Job Tracker:** how many audit and tax jobs have their management accounts in this year, what share is on time, and whether reviewed work went through On Point?
 - **TBA Tracker:** of the audit jobs completed and the tax returns submitted, how many covered the cost of their time?
-- **Audit 45D:** which audit jobs are past 45 days, and in which job status, client category and team?
-- **Tax 60D:** which tax jobs are past 60 days, what do they bill, and which team holds them?
+- **Audit 30D:** which audit jobs are past 30 days, and in which job status, client category and team?
+- **Tax 40D:** which tax jobs are past 40 days, what do they bill, and which team holds them?
 - **Audit TBA:** which completed audit jobs missed the budget test, by team and client category, and which companies are they?
 - **Tax TBA:** which submitted tax returns missed the budget test, and what does the team's weekly comment on each one say (in the export)?
 - **Tax On Point:** how many tax jobs past review have their quality-review form, and how many don't?
@@ -94,7 +94,7 @@ flowchart LR
 1. **Read.** Each file is fetched by its ID, and only the files IT granted can be reached. A file that was moved or renamed is still found, and the route used is logged.
 2. **Clean.** The old report's Power Query steps, ported one for one: about 20 status codes roll up into 4 status groups, and money like `1,234.56` or hours like `1:30` are read as numbers instead of being lost as text.
 3. **Combine.** Each job gets its invoice and its timesheet lines; the cost of a job is the hours booked × each person's grade rate for that year. Resignations are joined to each client's team and category.
-4. **Score the 3 Ons.** *On time*: draft within 45 days of the management accounts (audit) or 60 (tax). *On budget*: the fee covers the cost of the time, with a margin of at least 67%. *On point*: a quality-review submission exists.
+4. **Score the 3 Ons.** *On time*: draft within the target days of the management accounts (30 for audit, 40 for tax in this showcase). *On budget*: the fee covers the cost of the time, with at least the firm's target margin. *On point*: a quality-review submission exists.
 5. **Publish.** Six small files go to private storage, stamped with the build time. A run that fails changes nothing: the last good figures stay up, and the page says what went wrong.
 
 It takes about a minute, and then everyone sees the same new figures.
@@ -109,7 +109,7 @@ It takes about a minute, and then everyone sees the same new figures.
 
 ## Screens
 
-![On Tax 60D: one click on the "Draft Sent >60 Days" slice filters every chart and the table, a team opens to its companies, and the ✕ chip clears it](docs/images/demo.gif)
+![On Tax 40D: one click on the "Draft Sent >40 Days" slice filters every chart and the table, a team opens to its companies, and the ✕ chip clears it](docs/images/demo.gif)
 
 ### See where we stand
 
@@ -118,8 +118,8 @@ It takes about a minute, and then everyone sees the same new figures.
 <td colspan="2"><b>Job Tracker</b>: audit and tax side by side: jobs in this year, the share on time, and whether reviewed work went through On Point<br><img src="docs/images/01-job-tracker.png" alt="Job Tracker"></td>
 </tr>
 <tr>
-<td width="50%"><b>Audit 45D</b>: how late, by job status, client category and team<br><img src="docs/images/02-audit-45d.png" alt="Audit 45D"></td>
-<td width="50%"><b>Tax 60D</b>: the 60-day ring, fees by client category, and every team's jobs by status<br><img src="docs/images/03-tax-60d.png" alt="Tax 60D"></td>
+<td width="50%"><b>Audit 30D</b>: how late, by job status, client category and team<br><img src="docs/images/02-audit-on-time.png" alt="Audit 30D"></td>
+<td width="50%"><b>Tax 40D</b>: the 40-day ring, fees by client category, and every team's jobs by status<br><img src="docs/images/03-tax-on-time.png" alt="Tax 40D"></td>
 </tr>
 <tr>
 <td width="50%"><b>TBA Tracker</b>: finished audit and tax jobs that did, or did not, cover the cost of their time<br><img src="docs/images/04-tba-tracker.png" alt="TBA Tracker"></td>
@@ -131,7 +131,7 @@ It takes about a minute, and then everyone sees the same new figures.
 
 <table>
 <tr>
-<td width="50%"><b>Filter by client category</b>: "Private + Premier Private" picked with one tick, and every figure follows<br><img src="docs/images/06-filter-client-category.png" alt="Client Category filter"></td>
+<td width="50%"><b>Filter by client category</b>: "Tier A + Tier B" picked with one tick, and every figure follows<br><img src="docs/images/06-filter-client-category.png" alt="Client Category filter"></td>
 <td width="50%"><b>Click a chart to filter everything</b>: one click on a ring slice and every visual follows; a "Cross-filter" chip says what is applied, and its ✕ clears it<br><img src="docs/images/07-click-to-filter.png" alt="Click a chart to filter"></td>
 </tr>
 <tr>

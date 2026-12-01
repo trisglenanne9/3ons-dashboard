@@ -105,8 +105,8 @@ A full download of every source comes to close to 200 MB, most of it timesheet C
 
 | File | One row per | Used by |
 |---|---|---|
-| tax jobs | tax client per financial year | Job Tracker, TBA Tracker, Tax 60D, Tax TBA, Tax On Point |
-| audit jobs | audit job | Job Tracker, TBA Tracker, Audit 45D, Audit TBA |
+| tax jobs | tax client per financial year | Job Tracker, TBA Tracker, Tax 40D, Tax TBA, Tax On Point |
+| audit jobs | audit job | Job Tracker, TBA Tracker, Audit 30D, Audit TBA |
 | tax resignations | resigned tax client | both Resignation Trackers |
 | audit resignations | resigned audit client | both Resignation Trackers |
 | accounting resignations | item on the resignation list | both Resignation Trackers |
@@ -114,10 +114,10 @@ A full download of every source comes to close to 200 MB, most of it timesheet C
 
 The core definitions:
 
-- **Status group**: every status code rolls up to *MA Not In* (management accounts not yet received), *WIP*, *Draft Sent* (draft sent, with the client, submitted or completed) or *Backlog / Resigned / Struck off*.
+- **Status group**: every status code rolls up to *MA Not In* (management accounts not yet received), *WIP*, *Draft Sent* (draft sent, with the client, submitted or completed) or *Closed / Backlog*.
 - **Total MA In**: jobs whose management accounts came in this year and that are WIP or Draft Sent.
-- **Audit On Time** = 1 − (jobs with more than 45 days from management accounts to draft) ÷ jobs. **Tax On Time** is the same with 60 days.
-- **TBA category**: margin = (invoiced − cost of time booked) ÷ invoiced. *Meet TBA* at 67% or more, *Not Meet TBA* below; *No Timesheet* when no time was booked; *No Invoice* when time was booked but nothing invoiced. Audit counts completed jobs; tax counts submitted returns.
+- **Audit On Time** = 1 − (jobs with more than the target days from management accounts to draft) ÷ jobs, with one target for audit and another for tax.
+- **TBA category**: margin = (invoiced − cost of time booked) ÷ invoiced. *Meet TBA* at or above the firm's target margin, *Not Meet TBA* below; *No Timesheet* when no time was booked; *No Invoice* when time was booked but nothing invoiced. Audit counts completed jobs; tax counts submitted returns.
 - **On Point status**: *Reviewed with OnPointSubmission* when a quality-review submission exists this year; otherwise by how far the job has got.
 - **Fees to cover** = fees of clients who resigned in the date range − the value of work referred in by staff this year.
 - **Week**: Friday to Thursday.
