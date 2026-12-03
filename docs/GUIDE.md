@@ -16,7 +16,7 @@ The heads of Audit and Tax and their team managers use it to:
 
 | When | What |
 |---|---|
-| Every working day | The teams update their tax control workbooks and audit job logs as jobs move: status, dates, the weekly comment. Anyone can press **Refresh** to pull the latest in (usually 60 to 90 seconds). |
+| Every working day | The teams update their tax control workbooks and audit trackers as jobs move: status, dates, the weekly comment. Anyone can press **Refresh** to pull the latest in (usually 60 to 90 seconds). |
 | Overnight | The practice-management system's client export is renewed in SharePoint, and its job and timesheet exports are updated automatically too. The next refresh picks them up. |
 | Every week, at the review of open jobs with each team manager | Start on the Job Tracker; go to Audit 30D and Tax 40D for the late jobs, the TBA tabs for the jobs that missed, then the Resignation Trackers. |
 | Every Friday | A new week starts. The Resignation Tracker opens on the week that ended the day before (Friday to Thursday). |
@@ -169,7 +169,7 @@ The heads of Audit and Tax and their team managers use it to:
 | Tax time bands | WIP ≤ 20, 21–30, 31–40 and > 40 days; Draft Sent < 40 days (on time, 40 included) and > 40 days (late). |
 | On-time group | The inner ring and the *On Time Status Helper* slicers: *Draft Sent* = sent on time, *X On Time* = late whether sent or not, *WIP* = in progress and still within the deadline. |
 | Total Audit | This year's audit jobs that are MA Not In, WIP or Draft Sent: the live portfolio, including jobs still waiting for accounts. |
-| Fees (Aud) | The audit fee recorded in the team job logs, for this year's jobs. |
+| Fees (Aud) | The audit fee recorded in the team trackers, for this year's jobs. |
 | Tax Fee | The amount invoiced in the practice-management system, for this year's tax jobs. |
 | Invoiced | A job's invoiced time amount in the practice-management system. Where there are two jobs for the same client, year and service, the one carrying the fee is used. |
 | Cost of time | Hours booked to the job × the person's cost rate for their grade that year. Two non-billable task types are left out. |
@@ -201,7 +201,7 @@ The heads of Audit and Tax and their team managers use it to:
 | Audit On Time on the Job Tracker doesn't move with Total MA In | It covers every year's WIP and Draft Sent audit jobs, as the old card did; Total MA In counts this year only | Nothing to fix. |
 | Total MA In (Tax) is different on the Job Tracker and on Tax 40D | Tax 40D leaves out jobs with no tax team by default; the Job Tracker keeps them, as the old report did | Tick *(blank)* in the tax team list to compare. |
 | TBA counts are much smaller than Total MA In | TBA judges finished work only: completed audit jobs and submitted tax returns | Read them as "of the finished jobs". |
-| The two fee figures on Audit 30D disagree | *By Fee and Quantity* uses the amount invoiced in the practice-management system; *By Client Category* and *Fees (Aud)* use the audit fee in the job logs, as in the old report | Nothing to fix. |
+| The two fee figures on Audit 30D disagree | *By Fee and Quantity* uses the amount invoiced in the practice-management system; *By Client Category* and *Fees (Aud)* use the audit fee in the team trackers, as in the old report | Nothing to fix. |
 | A job's fee differs from one job in the practice-management system | Where the system holds two jobs for the same client, year and service, the one carrying the fee is used | Look at the other job. |
 | The Tax Resignation list total is lower than *Resigned* on Tax Fees to Cover | The list shows the six teams it tracks; the card covers every team | Nothing to fix. |
 | Fees to Cover hardly moves when you narrow the dates | *Resigned* follows the dates; *Referred* is fixed year to date | Read Fees to Cover with the year-to-date range. |

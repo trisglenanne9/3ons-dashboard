@@ -33,7 +33,7 @@ https://github.com/user-attachments/assets/1d5b6854-d084-46ca-9c14-5aefddad352a
 
 ## The problem
 
-The figures live in about thirty workbooks and exports kept by different teams: three yearly tax control workbooks, six audit team job logs, the resignation registers, two quality-review trackers, and the practice-management system's job and timesheet exports. A Power BI report pulled them together, but everyone who opened it needed a Power BI licence, it showed whatever its last refresh had pulled in, and its rules were hidden in page filters, saved slicer selections and measures that nobody could see from the page.
+The figures live in about thirty workbooks and exports kept by different teams: three yearly tax control workbooks, six audit team trackers, the resignation registers, two quality-review trackers, and the practice-management system's job and timesheet exports. A Power BI report pulled them together, but everyone who opened it needed a Power BI licence, it showed whatever its last refresh had pulled in, and its rules were hidden in page filters, saved slicer selections and measures that nobody could see from the page.
 
 The brief was simple: **match the Power BI numbers first, then improve**, and type nothing in by hand. Every figure is worked out again from the teams' own files each time the data is refreshed.
 
@@ -55,7 +55,7 @@ The brief was simple: **match the Power BI numbers first, then improve**, and ty
 flowchart LR
   subgraph SRC["Source files, read only"]
     TAX["3 tax control workbooks<br/>+ tax client index"]
-    AUD["6 audit team job logs<br/>+ audit resignation sheet"]
+    AUD["6 audit team trackers<br/>+ audit resignation sheet"]
     PMS["Practice-management exports<br/>jobs, timesheets, clients"]
     QR["2 quality-review trackers"]
     LIST["Accounting resignations<br/>SharePoint list"]
@@ -83,7 +83,7 @@ flowchart LR
 | Source | What it holds | How it's read | How often |
 |---|---|---|---|
 | Three yearly tax control workbooks | every tax client per year: status, team, client category, when the management accounts came in, days to draft, the weekly comment; plus the tax quality-review submissions | from SharePoint, never changed | updated by the tax team as jobs move; read on every refresh |
-| Six audit team job logs | every audit job: status, stage, days from management accounts to draft, audit fee, client category | from SharePoint, never changed | updated by each audit team; read on every refresh |
+| Six audit team trackers | every audit job: status, stage, days from management accounts to draft, audit fee, client category | from SharePoint, never changed | updated by each audit team; read on every refresh |
 | Resignation registers | audit and tax clients who resigned, with date, reason, fee, team and category | from SharePoint, never changed | read on every refresh |
 | Accounting resignations | clients leaving accounting services, which services, approval status | a SharePoint list, read only | read on every refresh |
 | The practice-management system's exports | every job and what it invoiced, every timesheet line, every client's tax team and category | CSV files the system drops into SharePoint | exported automatically; read on every refresh |
